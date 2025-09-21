@@ -28,8 +28,6 @@ export default function ModalBasic({ open, handleClose, row }) {
             <Typography id="modal-title" variant="h6" component="h2" sx={{fontWeight:600}}>
               Order Details
             </Typography>
-
-            {/* Map over the keys of the row */}
             {Object.entries(row).map(([key, value]) => (
               <Typography key={key} sx={{ mt: 1 }}>
                 <b>{key.charAt(0).toUpperCase() + key.slice(1)}:</b> {value}

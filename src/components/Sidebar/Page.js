@@ -48,7 +48,6 @@ const SidebarPagePart = () => {
         mb: 0.5,
         transition: "all 150ms ease-in-out",
         "&:hover": {
-            // bgcolor: "#f5f5f5",
             transform: "translateX(4px)",
         },
     };

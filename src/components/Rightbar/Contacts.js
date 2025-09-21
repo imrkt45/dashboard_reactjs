@@ -16,7 +16,6 @@ const Contacts = () => {
 
   return (
     <Box>
-      {/* Always show Contacts title */}
       <Typography fontSize="14px" fontWeight="600" gutterBottom>
         Contacts
       </Typography>
@@ -27,8 +26,6 @@ const Contacts = () => {
             <ListItemAvatar>
               <Avatar src={c.img} sx={{ width: 24, height: 24 }} />
             </ListItemAvatar>
-
-            {/* Show name only on tablet/desktop */}
             {!isMobile && (
               <ListItemText
                 primary={c.name}

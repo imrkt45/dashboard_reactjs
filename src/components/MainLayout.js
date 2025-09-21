@@ -7,7 +7,6 @@ import Activities from "./Rightbar/Activities";
 import Contacts from "./Rightbar/Contacts";
 import { motion } from "framer-motion";
 import { useTheme } from '@mui/material/styles';
-// import Sidebar from "../slider";
 
 const headerHeight = 64;
 

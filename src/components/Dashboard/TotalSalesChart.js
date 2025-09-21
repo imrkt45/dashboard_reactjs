@@ -38,7 +38,6 @@ export default function TotalSalesDonutChart() {
         display: 'flex',
         flexDirection: 'column',
         alignItems: 'flex-start',
-        // margin: '20px',
         width: '100%',
         maxWidth: isXs ? '90%' : isSm ? 350 : 380,
       }}
@@ -97,7 +96,6 @@ export default function TotalSalesDonutChart() {
         </Box>
       </Box>
 
-      {/* Custom Legend */}
       <Box sx={{ width: '100%', marginTop: `${padding}px`, display: 'flex', flexDirection: 'column', gap: `${legendGap}px` }}>
         {data.map((item) => (
           <Box

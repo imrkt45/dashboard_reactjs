@@ -3,10 +3,9 @@ import {
   AppBar, Toolbar, IconButton, InputBase, Box, Divider, Typography
 } from '@mui/material';
 import { useTheme } from '@mui/material/styles';
-import { useColorMode } from '../theme'; // <-- custom hook from theme.js
+import { useColorMode } from '../theme';
 import { useLocation } from 'react-router-dom';
 
-// Icons
 import StarBorderOutlinedIcon from '@mui/icons-material/StarBorderOutlined';
 import SearchIcon from '@mui/icons-material/Search';
 import AppsOutlinedIcon from '@mui/icons-material/AppsOutlined';
@@ -19,7 +18,7 @@ import GridViewOutlinedIcon from '@mui/icons-material/GridViewOutlined';
 const Header = ({ toggleRightbar }) => {
   const theme = useTheme();
   const { toggleColorMode } = useColorMode();
- const location = useLocation(); // React hook to track route changes
+ const location = useLocation();
   const isOrders = location.pathname.endsWith('orders');
   
   return (
